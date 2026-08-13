@@ -1,0 +1,21 @@
+{
+  "name": "QA_MaisonLumiere_API_Automation",
+  "version": "1.0.0",
+  "description": "API test automation for Maison Lumière built with Playwright and TypeScript",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report",
+    "test:auth": "playwright test tests/auth.spec.ts",
+    "test:products": "playwright test tests/products.spec.ts",
+    "swagger:generate": "npx openapi-typescript http://127.0.0.1:8000/openapi.json --output src/types/swagger.ts",
+    "swagger:update": "npm run swagger:generate"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.47.0",
+    "@types/node": "^20.14.0",
+    "dotenv": "^16.4.5",
+    "openapi-typescript": "^14.1.0",
+    "typescript": "^5.5.0"
+  }
+}
